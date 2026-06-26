@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / CPU cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+
+# Claude Code
+.claude/
+
+# Project specific ignores
+meme_videos/
+output/
